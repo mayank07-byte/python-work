@@ -1,0 +1,1 @@
+Hello, my name is Mayank Tanishk. This is my Assignment 1 of Python. This is the text file in which I am writing this.
